@@ -14,8 +14,8 @@ Use the links below to download the installer for your system:
 
 | Supported system | Download link |
 |---|---|
-| Windows 10 / 11 (64-bit) | [Download installer](https://rdkstudio.bj.bcebos.com/rdkstudio-new/win32/RDK%20Studio%20Setup.exe) |
-| macOS (Apple Silicon / M series) | [Download installer](https://rdkstudio.bj.bcebos.com/rdkstudio-new/darwin/arm64/RDK%20Studio-arm64.dmg) |
+| Windows| [Download installer](https://rdkstudio.bj.bcebos.com/rdkstudio-new/win32/RDK%20Studio%20Setup.exe) |
+| macOS | [Download installer](https://rdkstudio.bj.bcebos.com/rdkstudio-new/darwin/arm64/RDK%20Studio-arm64.dmg) |
 
 RDK Studio does not provide 32-bit Windows, Windows 7 / 8 / 8.1, Intel Mac, or Linux / Ubuntu desktop client installers.
 
