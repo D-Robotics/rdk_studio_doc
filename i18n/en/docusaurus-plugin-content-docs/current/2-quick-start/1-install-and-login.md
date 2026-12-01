@@ -10,16 +10,16 @@ This guide walks you through installing the client, signing in, and essential fi
 
 ## Install the client
 
-Download the installer for your desktop OS from the D-Robotics official release page:
+Use the links below to download the installer for your system:
 
-| Supported desktop OS | Installer format |
+| Supported system | Download link |
 |---|---|
-| Windows 10 / 11 (64-bit) | `.exe` installer |
-| macOS (Apple Silicon / M series) | `.dmg` |
+| Windows 10 / 11 (64-bit) | [Download installer](https://rdkstudio.bj.bcebos.com/rdkstudio-new/win32/RDK%20Studio%20Setup.exe) |
+| macOS (Apple Silicon / M series) | [Download installer](https://rdkstudio.bj.bcebos.com/rdkstudio-new/darwin/arm64/RDK%20Studio-arm64.dmg) |
 
 RDK Studio does not provide 32-bit Windows, Windows 7 / 8 / 8.1, Intel Mac, or Linux / Ubuntu desktop client installers.
 
-On first launch under Windows or macOS (Apple Silicon), the OS may ask you to confirm the app source. After you confirm the package comes from the D-Robotics official release page, follow the system prompts to allow it to run.
+On first launch under Windows or macOS (Apple Silicon), the OS may ask you to confirm the app source. After you confirm the package comes from the official download links above, follow the system prompts to allow it to run.
 
 ## First sign-in
 
