@@ -10,16 +10,16 @@ description: '安装客户端、登录账号并完成首次启动设置'
 
 ## 安装客户端
 
-从 D-Robotics 官方发布页面下载对应电脑系统的安装包：
+点击以下链接下载对应系统的安装包：
 
-| 支持的电脑系统 | 安装包格式 |
+| 支持的系统 | 下载链接 |
 |---|---|
-| Windows 10 / 11（64-bit） | `.exe` 安装器 |
-| macOS（Apple Silicon / M 系列芯片） | `.dmg` |
+| Windows 10 / 11（64-bit） | [下载安装包](https://rdkstudio.bj.bcebos.com/rdkstudio-new/win32/RDK%20Studio%20Setup.exe) |
+| macOS（Apple Silicon / M 系列芯片） | [下载安装包](https://rdkstudio.bj.bcebos.com/rdkstudio-new/darwin/arm64/RDK%20Studio-arm64.dmg) |
 
 RDK Studio 暂不提供 32 位 Windows、Windows 7 / 8 / 8.1、Intel Mac、Linux / Ubuntu 桌面客户端安装包。
 
-Windows 与 macOS（Apple Silicon）首次启动时，系统可能会提示确认应用来源。确认安装包来自 D-Robotics 官方发布页面后，按系统提示允许运行。
+Windows 与 macOS（Apple Silicon）首次启动时，系统可能会提示确认应用来源。确认安装包来自上方官方下载链接后，按系统提示允许运行。
 
 ## 首次登录
 
