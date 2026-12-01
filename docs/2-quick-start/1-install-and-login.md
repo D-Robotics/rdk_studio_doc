@@ -14,8 +14,8 @@ description: '安装客户端、登录账号并完成首次启动设置'
 
 | 支持的系统 | 下载链接 |
 |---|---|
-| Windows 10 / 11（64-bit） | [下载安装包](https://rdkstudio.bj.bcebos.com/rdkstudio-new/win32/RDK%20Studio%20Setup.exe) |
-| macOS（Apple Silicon / M 系列芯片） | [下载安装包](https://rdkstudio.bj.bcebos.com/rdkstudio-new/darwin/arm64/RDK%20Studio-arm64.dmg) |
+| Windows | [下载安装包](https://rdkstudio.bj.bcebos.com/rdkstudio-new/win32/RDK%20Studio%20Setup.exe) |
+| macOS | [下载安装包](https://rdkstudio.bj.bcebos.com/rdkstudio-new/darwin/arm64/RDK%20Studio-arm64.dmg) |
 
 RDK Studio 暂不提供 32 位 Windows、Windows 7 / 8 / 8.1、Intel Mac、Linux / Ubuntu 桌面客户端安装包。
 
