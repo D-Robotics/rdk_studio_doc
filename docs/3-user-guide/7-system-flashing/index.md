@@ -10,7 +10,7 @@ description: '选择板型与镜像并开始系统烧录'
 
 | 场景 | 操作 |
 |---|---|
-| RDK X3 / X5 TF 卡 | 选择官方镜像或本机镜像，插卡后选择目标盘 |
+| RDK X3 / X5 Micro SD 卡 | 选择官方镜像或本机镜像，插卡后选择目标盘 |
 | X5 eMMC | 使用匹配该型号的 eMMC 流程 |
 | S100 / S100P | 使用当前桌面环境支持的应用内固件准备与写入 |
 | S600 | 按页面打开官方 XBurn 指引，手动选择固件和烧录 |
@@ -23,6 +23,6 @@ description: '选择板型与镜像并开始系统烧录'
 ## 继续阅读
 
 - [快速烧录流程](../../2-quick-start/2-flash-system.md)
-- [TF 卡](./2-tf-card.md)
+- [Micro SD 卡](./2-tf-card.md)
 - [eMMC](./3-emmc.md)
 - [S100 / S600](./4-s100-xburn.md)
