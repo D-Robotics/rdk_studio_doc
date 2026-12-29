@@ -12,13 +12,13 @@ RDK Studio 对 RDK 系列开发板支持最完整，同时也允许通过 SSH �
 
 ## RDK S600
 
-新手引导支持选择 RDK S600。系统烧录使用 S600 对应的 XBurn 手动流程，不使用 TF 卡镜像或应用内 S100 写入；设备启动后可通过 SSH 接入。板型能力以当前页面和设备探测为准。详见 [S100 与 S600 烧录](../3-user-guide/7-system-flashing/4-s100-xburn.md)。
+新手引导支持选择 RDK S600。系统烧录使用 S600 对应的 XBurn 手动流程，不使用 Micro SD 卡镜像或应用内 S100 写入；设备启动后可通过 SSH 接入。板型能力以当前页面和设备探测为准。详见 [S100 与 S600 烧录](../3-user-guide/7-system-flashing/4-s100-xburn.md)。
 
 ## RDK 设备支持情况
 
 | 项目 | RDK X3 | RDK X5 | RDK S100 / S100P |
 |---|---|---|---|
-| **烧录方式** | TF 卡烧录 | TF 卡烧录；带 eMMC 的型号可使用 eMMC 流程 | S100 烧录流程，页面会引导准备 XBurn |
+| **烧录方式** | Micro SD 卡烧录 | Micro SD 卡烧录；带 eMMC 的型号可使用 eMMC 流程 | S100 烧录流程，页面会引导准备 XBurn |
 | **Type-C 直连** | 不支持 | 支持 | 支持 |
 | **OpenClaw 部署** | 支持，需设备能 SSH 访问 | 支持，需设备能 SSH 或 Type-C 接入 | 支持，需设备在线且网络可用 |
 
