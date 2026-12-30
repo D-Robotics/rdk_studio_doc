@@ -6,6 +6,8 @@
 
 import { themes as prismThemes } from "prism-react-renderer";
 
+const guajiAssistantOrigin = process.env.GUAJI_ASSISTANT_ORIGIN?.trim();
+
 // 英文站静态资源挂在 /en/ 子路径下，埋点脚本 src 需带 locale 前缀，否则英文站 404
 const localePrefix = process.env.DOCUSAURUS_CURRENT_LOCALE === "en" ? "/en" : "";
 
@@ -224,7 +226,7 @@ const config = {
       },
     }),
   themes: ["@docusaurus/theme-mermaid"],
-  plugins: ['@d-robotics/docusaurus-plugin-guaji', require.resolve("./plugins/docScopePlugin.js")],
+  plugins: [['@d-robotics/docusaurus-plugin-guaji', guajiAssistantOrigin ? { assistantOrigin: guajiAssistantOrigin } : {}], require.resolve("./plugins/docScopePlugin.js")],
 };
 
 export default config;
